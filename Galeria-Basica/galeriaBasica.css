@@ -1,0 +1,14 @@
+#titulo {
+    text-align: center;
+    font-size: 3rem;
+    background-color: coral;
+    background: linear-gradient(top, blue, rgb(124, 210, 212));
+    background: -webkit-linear-gradient(top, blue, rgb(124, 210, 212));
+    background: -moz-linear-gradient(top, blue, rgb(124, 210, 212));
+    background: -o-linear-gradient(top, blue, rgb(124, 210, 212));
+    width: 100%;
+    border-radius: 30px;
+    margin: 40px auto;
+    box-shadow: grey 10px 10px 10px;
+
+}
